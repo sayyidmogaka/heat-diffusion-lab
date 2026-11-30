@@ -1,0 +1,9 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "HeatLab: run CPU baseline", "type": "process", "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe", "args": ["-m", "heat_diffusion.run"], "options": {"cwd": "${workspaceFolder}"}, "problemMatcher": []},
+    {"label": "HeatLab: heterogeneous material", "type": "process", "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe", "args": ["-m", "heat_diffusion.run", "--config", "configs/heterogeneous.json", "--output", "outputs/heterogeneous"], "options": {"cwd": "${workspaceFolder}"}, "problemMatcher": []},
+    {"label": "HeatLab: convergence study", "type": "process", "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe", "args": ["-m", "heat_diffusion.convergence"], "options": {"cwd": "${workspaceFolder}"}, "problemMatcher": []},
+    {"label": "HeatLab: tests", "type": "process", "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe", "args": ["-m", "pytest", "-q"], "options": {"cwd": "${workspaceFolder}"}, "problemMatcher": []}
+  ]
+}

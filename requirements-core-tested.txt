@@ -1,0 +1,5 @@
+# Observed direct core/test versions, Python 3.14.2 on Windows, 2026-11-27.
+# MPI and CUDA dependencies remain hardware/platform-specific and optional.
+numpy==2.4.1
+matplotlib==3.10.8
+pytest==9.2.0

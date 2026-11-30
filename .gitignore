@@ -1,0 +1,79 @@
+# Files kept only on this computer
+/local/
+
+# Python environments and generated build/cache files
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Local configuration, credentials, and private keys
+.env
+.env.*
+!.env.example
+credentials.json
+client_secret*.json
+service-account*.json
+service_account*.json
+kaggle.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Training artifacts (store checkpoints under models/ or local/)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# Logs and operating-system files
+*.log
+logs/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Generated fields, plots, and benchmark results; keep empty folder markers
+/outputs/*
+!/outputs/.gitkeep
+/results/*
+!/results/.gitkeep
+
+# Private tooling and scratch material
+/.local-notes/
+/notes/
+/scratch/
+/.cursor/
+/.idea/
+*.swp
+*.swo
+*~
+
+# Raw scientific arrays and downloaded archives
+/data/*
+!/data/README.md
+/datasets/*
+!/datasets/README.md
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.hdf
+*.nc
+*.zarr/
+*.zip
+*.tar
+*.tar.gz
+*.7z

@@ -1,0 +1,6 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "HeatLab: debug CPU solver", "type": "debugpy", "request": "launch", "module": "heat_diffusion.run", "cwd": "${workspaceFolder}", "console": "integratedTerminal", "justMyCode": true}
+  ]
+}

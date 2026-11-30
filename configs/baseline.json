@@ -1,0 +1,9 @@
+{
+  "n": 65,
+  "final_time": 0.01,
+  "cfl_safety": 0.9,
+  "conductivity": 1.0,
+  "capacity": 1.0,
+  "contrast": 0.0,
+  "initial": "gaussian"
+}
