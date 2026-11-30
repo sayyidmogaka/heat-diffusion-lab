@@ -165,7 +165,3 @@ heat-diffusion-lab/
 - [Verification record](VERIFICATION.md) — completed checks and limitations.
 - [Roadmap](ROADMAP.md) — planned development and research milestones.
 - [References](REFERENCES.md) — related literature and technical resources.
-
-## Author
-
-[Sayyid Mogaka](https://sayyidmogaka.github.io/) — scientific computing, numerical modelling and high-performance computing.
