@@ -20,6 +20,24 @@ Open `outputs/serial.png` to see heat spread from a localized warm spot. The sam
 
 Edit `configs/baseline.json` instead of source code for your first experiments. `n` counts all grid nodes including boundaries; `final_time` is physical simulation time in dimensionless units, not a number of steps. The solver calculates a stable time step and reaches that final time exactly up to floating-point arithmetic.
 
+## Example outputs
+
+These CPU examples compare the initial and final temperature fields using the same color scale.
+
+### Uniform material
+
+![Initial and final temperature in uniform material](outputs/serial.png)
+
+[Run summary](outputs/serial.json) | [Temperature arrays](outputs/serial.npz)
+
+### Heterogeneous material
+
+![Initial and final temperature with varying conductivity](outputs/heterogeneous.png)
+
+[Run summary](outputs/heterogeneous.json) | [Temperature arrays](outputs/heterogeneous.npz)
+
+[Convergence-study results](outputs/convergence.json) record the sine-solution refinement check. The saved timings are single-run CPU diagnostics, as described in [VERIFICATION.md](VERIFICATION.md).
+
 ## Model and method
 
 We solve `C*dT/dt = div(k*grad(T))` on `[0,1]^2`, with positive conductivity, positive constant heat capacity, no source, and temperature zero on every boundary. The initial warm spot is centred at `(0.25,0.5)`. A sine initial condition provides an exact continuum solution for uniform material.
@@ -83,8 +101,10 @@ Use `local/` for private working notes, downloaded papers, scratch files, or any
 other files you do not want in GitHub. Everything inside that folder is ignored
 by Git. The supplied `local/README.md` and `local/NOTES.md` are local-only too.
 
-The `.gitignore` also excludes virtual environments, caches, logs, credentials,
-private keys, model checkpoints, and the project's generated data/output folders.
+The `.gitignore` excludes virtual environments, caches, logs, credentials,
+private keys, model checkpoints, raw datasets, and scratch benchmark results.
+The example plots, JSON summaries, convergence results, and their two small
+temperature-array files under `outputs/` are versioned with the project.
 Keep reusable code, configuration templates, the roadmap, and reference links in
 the normal project folders so they can be versioned. `.env.example` is allowed as
 a template; it must contain placeholders rather than real credentials.

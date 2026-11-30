@@ -1,0 +1,28 @@
+{
+  "backend": "numpy-serial",
+  "config": {
+    "n": 65,
+    "final_time": 0.01,
+    "cfl_safety": 0.9,
+    "conductivity": 1.0,
+    "capacity": 1.0,
+    "contrast": 1.2,
+    "initial": "gaussian"
+  },
+  "config_sha256": "9f29d56155ded69aea61a14e99359c0ba21815f598033b0c1db1e47f18de91de",
+  "python": "3.14.2",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "numpy": "2.4.1",
+  "precision": "float64",
+  "units": "dimensionless",
+  "dt": 1.658374792703151e-05,
+  "steps": 603,
+  "compute_seconds": 0.03567670006304979,
+  "setup_seconds": 0.0013858999591320753,
+  "minimum_temperature": 0.0,
+  "maximum_temperature": 0.1151892100670898,
+  "initial_heat": 0.015707954198694977,
+  "final_heat": 0.013857755927782725,
+  "mlups": 67.08319423518482,
+  "mpi_ranks": 1
+}

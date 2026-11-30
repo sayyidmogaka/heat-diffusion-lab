@@ -45,9 +45,7 @@ logs/
 Thumbs.db
 Desktop.ini
 
-# Generated fields, plots, and benchmark results; keep empty folder markers
-/outputs/*
-!/outputs/.gitkeep
+# Benchmark scratch results remain local; example outputs are versioned
 /results/*
 !/results/.gitkeep
 
@@ -77,3 +75,7 @@ Desktop.ini
 *.tar
 *.tar.gz
 *.7z
+
+# Small arrays accompanying the published example plots
+!/outputs/serial.npz
+!/outputs/heterogeneous.npz

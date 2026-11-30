@@ -1,0 +1,52 @@
+{
+  "study": "dt proportional to h^2; combined convergence, not isolated temporal order",
+  "rows": [
+    {
+      "n": 17,
+      "h": 0.0625,
+      "dt": 0.0008333333333333334,
+      "steps": 12,
+      "compute_seconds": 0.0005492999916896224,
+      "setup_seconds": 0.308082600007765,
+      "minimum_temperature": 0.0,
+      "maximum_temperature": 0.8200502465749349,
+      "initial_heat": 0.402683081718037,
+      "final_heat": 0.33022036045443093,
+      "mlups": 4.91534687938902,
+      "linf_error": 0.0008184708406050456,
+      "discrete_l2_error": 0.0004092354203024676
+    },
+    {
+      "n": 33,
+      "h": 0.03125,
+      "dt": 0.0002173913043478261,
+      "steps": 46,
+      "compute_seconds": 0.0013985000550746918,
+      "setup_seconds": 0.0002120999852195382,
+      "minimum_temperature": 0.0,
+      "maximum_temperature": 0.8206507581044713,
+      "initial_heat": 0.4046338498358414,
+      "final_heat": 0.332063075622514,
+      "mlups": 31.609580449847765,
+      "linf_error": 0.0002179593110686051,
+      "discrete_l2_error": 0.00010897965553427819,
+      "observed_order": 1.9088721832603732
+    },
+    {
+      "n": 65,
+      "h": 0.015625,
+      "dt": 5.46448087431694e-05,
+      "steps": 183,
+      "compute_seconds": 0.008448900072835386,
+      "setup_seconds": 0.0003336999798193574,
+      "minimum_temperature": 0.0,
+      "maximum_temperature": 0.8208138366491509,
+      "initial_heat": 0.4051219839581931,
+      "final_heat": 0.3325297299636402,
+      "mlups": 85.96704822385836,
+      "linf_error": 5.488076638904271e-05,
+      "discrete_l2_error": 2.744038319450124e-05,
+      "observed_order": 1.9896863024747835
+    }
+  ]
+}
